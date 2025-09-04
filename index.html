@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ruleta de Colores (Vertical) + Música & Voz</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap" id="app">
+    <div class="stage" id="stage">
+      <div class="label" id="label">Listo</div>
+    </div>
+    <div class="controls">
+      <button id="startBtn">Iniciar</button>
+      <span class="tiny">Espacio = Iniciar • Enter = Iniciar</span>
+      <div class="row">
+        <label class="switch"><input id="musicToggle" type="checkbox" checked /> 🎵 Música</label>
+        <label class="switch"><input id="voiceToggle" type="checkbox" checked /> 🔊 Voz infantil</label>
+        <label class="vol">Vol:
+          <input id="volRange" type="range" min="0" max="1" step="0.01" value="0.35" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
